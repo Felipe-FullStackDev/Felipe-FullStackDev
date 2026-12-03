@@ -19,15 +19,15 @@ Name: Felipe Mariano
 Role: Computer Science Student
 Location: Brazil
 Focus:
-  - Backend Development
+  - Data Analyst
+  - CiberSecurity
   - Artificial Intelligence
   - Cloud Computing
   - Automation
 
 Currently Learning:
-  - Docker
+  - Python
   - Git & GitHub
-  - Spring Boot
   - AI Engineering
 ```
 
@@ -37,7 +37,7 @@ Currently Learning:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,docker,git,github,mysql,postgresql,html,css,js" />
+<img src="https://skillicons.dev/icons?i=java,angular,bootstrap,python,git,github,mysql,html,css,js" />
 
 </div>
 
@@ -46,45 +46,20 @@ Currently Learning:
 # Tactical Arsenal
 
 ```diff
-+ Java & Spring Boot
++ Java
 + Python Automation
 + SQL & Database Modeling
 + Front-End Development
 + Cloud Fundamentals
-+ REST APIs
-+ Git & Docker
++ Git
 + Artificial Intelligence
 ```
-
----
-
-# Black Knights Operations
-
-## ⚔️ Operation Ragnarok
-
-📌 Web system focused on performance and organization.
-
-## 🤖 Geass AI
-
-📌 Artificial intelligence chatbot project using Python.
-
-## ☁️ Britannia Cloud Division
-
-📌 Cloud computing studies and deployment practices.
-
-## 🧩 Zero Protocol
-
-📌 Backend API using Java + Spring Boot.
-
----
 
 # Certifications
 
 🏅 Cambridge English Certification — B1 Level
 🏅 Python do Básico ao Avançado
 🏅 Front-End Developer — SENAI
-🏅 GFT Cloud Fundamentals Bootcamp
-🏅 NTT DATA Java & Spring Boot Bootcamp
 
 ---
 
